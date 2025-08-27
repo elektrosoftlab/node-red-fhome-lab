@@ -1,0 +1,161 @@
+[
+    {
+        "id": "4bba30fa9ccada6a",
+        "type": "tab",
+        "label": "Zadanie 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "b13b5d45537cdb3a",
+        "type": "comment",
+        "z": "4bba30fa9ccada6a",
+        "name": "Światło - sterowanie z wielu przycisków. Załączanie i wyłączanie na przekaźniku.",
+        "info": "",
+        "x": 360,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "5d9031c1596f3ef3",
+        "type": "device-input-node",
+        "z": "4bba30fa9ccada6a",
+        "name": "i16o15_1",
+        "device_id": "i16o15_1(1)",
+        "device_property_name": "input",
+        "x": 160,
+        "y": 980,
+        "wires": [
+            [
+                "1de6297fd26675af"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "1c6ba248c9fe57e4",
+        "type": "device-input-node",
+        "z": "4bba30fa9ccada6a",
+        "name": "i16o15_2",
+        "device_id": "i16o15_2(2)",
+        "device_property_name": "input",
+        "x": 160,
+        "y": 1060,
+        "wires": [
+            [
+                "1de6297fd26675af"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "3dce8c63b3a85191",
+        "type": "device-input-node",
+        "z": "4bba30fa9ccada6a",
+        "name": "i16o15_3",
+        "device_id": "i16o15_3(3)",
+        "device_property_name": "input",
+        "x": 160,
+        "y": 1120,
+        "wires": [
+            [
+                "1de6297fd26675af"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "0b38d8dc04383435",
+        "type": "device-input-node",
+        "z": "4bba30fa9ccada6a",
+        "name": "i16o15_4",
+        "device_id": "i16o15_4(4)",
+        "device_property_name": "input",
+        "x": 160,
+        "y": 1180,
+        "wires": [
+            [
+                "1de6297fd26675af"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "1de6297fd26675af",
+        "type": "logic-gate-or",
+        "z": "4bba30fa9ccada6a",
+        "name": "or",
+        "filter_duplicated_values": true,
+        "x": 450,
+        "y": 1080,
+        "wires": [
+            [
+                "6925d005228fe3f1"
+            ]
+        ]
+    },
+    {
+        "id": "ef4757ccc583d196",
+        "type": "device-output-node",
+        "z": "4bba30fa9ccada6a",
+        "name": "i16o15_1",
+        "device_id": "i16o15_1(1)",
+        "device_property_name": "output",
+        "filter_duplicated_values": true,
+        "remember_last_value": true,
+        "x": 900,
+        "y": 1080,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "6925d005228fe3f1",
+        "type": "d-shift-node",
+        "z": "4bba30fa9ccada6a",
+        "name": "d-latch",
+        "input_edge": "rising",
+        "x": 650,
+        "y": 1080,
+        "wires": [
+            [
+                "ef4757ccc583d196"
+            ]
+        ]
+    },
+    {
+        "id": "55bd87a9ad6a4c1c",
+        "type": "inject",
+        "z": "4bba30fa9ccada6a",
+        "name": "inject",
+        "x": 170,
+        "y": 1240,
+        "wires": [
+            [
+                "1de6297fd26675af"
+            ]
+        ]
+    },
+    {
+        "id": "e7083f70254b5138",
+        "type": "comment",
+        "z": "4bba30fa9ccada6a",
+        "name": "Wejścia - dowolne wejścia modułu developer",
+        "info": "",
+        "x": 250,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "823e7602c3117c6a",
+        "type": "comment",
+        "z": "4bba30fa9ccada6a",
+        "name": "Wyjście - dowolny przekaźnik",
+        "info": "",
+        "x": 200,
+        "y": 380,
+        "wires": []
+    }
+]
