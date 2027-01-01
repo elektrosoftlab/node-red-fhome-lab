@@ -1,2 +1,3 @@
 # node-red-fhome-lab
-F&amp;Home flows
+
+Practical Node-RED integration exercises for F&Home building automation systems, designed for electricians and automation integrators.
